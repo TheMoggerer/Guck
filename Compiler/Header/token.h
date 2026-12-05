@@ -7,7 +7,7 @@ typedef struct {
 	uint64_t Type;
 	uint64_t Line;
 	uint64_t Column;
-	Guck_String Data;
+	Guck_StringView Data;
 } Guck_Token;
 
 typedef struct {
