@@ -117,7 +117,7 @@ bool Guck_ArenaString_AppendString(Guck_ArenaString* this, Guck_String* other)
 	memcpy(this->Content + this->Count, other->Content, other->Count);
 	this->Count += other->Count;
 
-	return false;
+	return true;
 }
 
 bool Guck_ArenaString_AppendArenaString(Guck_ArenaString* this, Guck_ArenaString* other)
@@ -127,7 +127,7 @@ bool Guck_ArenaString_AppendArenaString(Guck_ArenaString* this, Guck_ArenaString
 	memcpy(this->Content + this->Count, other->Content, other->Count);
 	this->Count += other->Count;
 
-	return false;
+	return true;
 }
 
 Guck_ArenaString Guck_ArenaString_Copy(Guck_ArenaString* this)
