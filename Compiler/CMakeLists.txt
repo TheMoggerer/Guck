@@ -3,6 +3,8 @@ add_library(GuckCompiler
 	"Source/lexer.c"
 	"Source/token.c"
     "Source/str.c"
+    "Source/arena.c"
+    "Source/vector.c"
 )
 
 target_include_directories(GuckCompiler

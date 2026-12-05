@@ -2,6 +2,8 @@
 #include "../../Header/lexer.h"
 #include "../../Header/token.h"
 #include "../../Header/str.h"
+#include "../../Header/arena.h"
+#include "../../Header/vector.h"
 
 #ifdef REMOVE_GUCK_NAMESPACE
 
@@ -11,6 +13,20 @@
 #define String_AppendCString Guck_String_AppendCString
 #define String_AppendString Guck_String_AppendString
 #define String_Free Guck_String_Free
+#define String_Copy Guck_String_Copy
+#define String_AppendArenaString Guck_String_AppendArenaString
+
+#define ArenaString Guck_ArenaString
+#define ArenaString_Convert Guck_ArenaString_Convert
+#define ArenaString_AppendChar Guck_ArenaString_AppendChar
+#define ArenaString_AppendCString Guck_ArenaString_AppendCString
+#define ArenaString_AppendString Guck_ArenaString_AppendString
+#define ArenaString_AppendArenaString Guck_ArenaString_AppendArenaString
+#define ArenaString_Copy Guck_ArenaString_Copy
+
+#define StringView Guck_StringView
+#define StringView_RefString Guck_StringView_RefString
+#define StringView_RefArenaString Guck_StringView_RefArenaString
 
 #define Token Guck_Token
 #define TokenVector Guck_TokenVector
@@ -21,5 +37,24 @@
 #define Lexer Guck_Lexer
 #define Lexer_Peek Guck_Lexer_Peek
 #define Lexer_Advance Guck_Lexer_Advance
+
+#define Arena Guck_Arena
+#define Arena_Init Guck_Arena_Init
+#define Arena_Alloc Guck_Arena_Alloc
+#define Arena_Free Guck_Arena_Free
+#define Arena_FreeLast Guck_Arena_FreeLast
+#define Arena_Bump Guck_Arena_Bump
+
+#define Vector Guck_Vector
+#define Vector_Init Guck_Vector_Init
+#define Vector_PushBack Guck_Vector_PushBack
+#define Vector_Pop Guck_Vector_Pop
+#define Vector_Reserve Guck_Vector_Reserve
+#define Vector_Free Guck_Vector_Free
+
+#define ArenaVector Guck_ArenaVector
+#define ArenaVector_Init Guck_ArenaVector_Init
+#define ArenaVector_PushBack Guck_ArenaVector_PushBack
+#define ArenaVector_Pop Guck_ArenaVector_Pop
 
 #endif
