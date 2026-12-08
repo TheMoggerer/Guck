@@ -3,8 +3,10 @@
 #include <stdint.h>
 #include "str.h"
 
+#define GUCK_TOKENTYPE uint64_t
+
 typedef struct {
-	uint64_t Type;
+	GUCK_TOKENTYPE Type;
 	uint64_t Line;
 	uint64_t Column;
 	Guck_StringView Data;

@@ -49,8 +49,12 @@ typedef struct {
 	size_t Count;
 } Guck_StringView;
 
+Guck_StringView Guck_StringView_Convert(const char* c_string);
+
 Guck_StringView Guck_StringView_RefString(Guck_String* string);
 
 Guck_StringView Guck_StringView_RefArenaString(Guck_ArenaString* string);
+
+bool Guck_StringView_Compare(Guck_StringView this, Guck_StringView other);
 
 void Guck_String_AppendArenaString(Guck_String* this, Guck_ArenaString* other);

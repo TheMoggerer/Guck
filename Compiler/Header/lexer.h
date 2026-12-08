@@ -6,9 +6,16 @@
 typedef struct {
 	Guck_StringView Source;
 	size_t Index;
+	uint64_t Line;
+	uint64_t Column;
 } Guck_Lexer;
 
 char Guck_Lexer_Peek(Guck_Lexer* this);
 bool Guck_Lexer_Advance(Guck_Lexer* this);
+
+GUCK_TOKENTYPE Guck_GetKeyword(Guck_StringView str);
+GUCK_TOKENTYPE Guck_GetSymbol(char c);
+bool Guck_IsNum(Guck_StringView str);
+void Guck_Lexer_GetString(Guck_Lexer* lexer, Guck_Token* token);
 
 Guck_Token Guck_Lexer_GetNextToken(Guck_Lexer* this, Guck_Arena* arena);

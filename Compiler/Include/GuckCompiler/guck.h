@@ -27,6 +27,8 @@
 #define StringView Guck_StringView
 #define StringView_RefString Guck_StringView_RefString
 #define StringView_RefArenaString Guck_StringView_RefArenaString
+#define StringView_Compare Guck_StringView_Compare
+#define StringView_Convert Guck_StringView_Convert
 
 #define Token Guck_Token
 #define TokenVector Guck_TokenVector
@@ -49,7 +51,6 @@
 #define Vector_Init Guck_Vector_Init
 #define Vector_PushBack Guck_Vector_PushBack
 #define Vector_Pop Guck_Vector_Pop
-#define Vector_Reserve Guck_Vector_Reserve
 #define Vector_Free Guck_Vector_Free
 
 #define ArenaVector Guck_ArenaVector
