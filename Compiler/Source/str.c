@@ -85,7 +85,7 @@ Guck_ArenaString Guck_ArenaString_Convert(const char* c_string, Guck_Arena* aren
 	str.Content = (char*)Guck_Arena_Alloc(arena, str.Count, 1);
 	str.CurrentArena = arena;
 	if (str.Content == NULL) return str;
-	memcpy(str.Content, c_string, str.Count + len);
+	memcpy(str.Content, c_string, str.Count);
 
 	return str;
 }
@@ -176,4 +176,29 @@ void Guck_String_AppendArenaString(Guck_String* this, Guck_ArenaString* other)
 	this->Content = new_content;
 	this->Capacity = new_capacity;
 	this->Count = new_capacity;
+}
+
+bool Guck_StringView_Compare(Guck_StringView this, Guck_StringView other)
+{
+	if (this.Count != other.Count) return false;
+
+	for (size_t i = 0; i < this.Count; i++)
+	{
+		if (this.Content[i] != other.Content[i])
+			return false;
+	}
+
+	return true;
+}
+
+Guck_StringView Guck_StringView_Convert(const char* c_string)
+{
+	Guck_StringView str;
+	size_t len = strlen(c_string);
+	str.Count = len;
+	str.Content = (char*)malloc(str.Count);
+	if (str.Content == NULL) return str;
+	memcpy(str.Content, c_string, str.Count);
+
+	return str;
 }
