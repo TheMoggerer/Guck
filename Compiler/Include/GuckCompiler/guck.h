@@ -28,7 +28,7 @@
 #define StringView_RefString Guck_StringView_RefString
 #define StringView_RefArenaString Guck_StringView_RefArenaString
 #define StringView_Compare Guck_StringView_Compare
-#define StringView_Convert Guck_StringView_Convert
+#define StringView_RefCString Guck_StringView_RefCString
 
 #define Token Guck_Token
 #define TokenVector Guck_TokenVector
@@ -38,7 +38,14 @@
 
 #define Lexer Guck_Lexer
 #define Lexer_Peek Guck_Lexer_Peek
+#define Lexer_PeekAhead Guck_Lexer_PeekAhead
 #define Lexer_Advance Guck_Lexer_Advance
+#define Lexer_GetNextToken Guck_Lexer_GetNextToken
+#define Lexer_GetKeyword Guck_Lexer_GetKeyword
+#define Lexer_GetNum Guck_Lexer_GetNum
+#define Lexer_GetString Guck_Lexer_GetString
+#define Lexer_IsWhitespace Guck_Lexer_IsWhitespace
+#define Lexer_GetSymbol Guck_Lexer_GetSymbol
 
 #define Arena Guck_Arena
 #define Arena_Init Guck_Arena_Init

@@ -3,7 +3,7 @@
 #include <stdint.h>
 #include "str.h"
 
-#define GUCK_TOKENTYPE uint64_t
+#define GUCK_TOKENTYPE uint32_t
 
 typedef struct {
 	GUCK_TOKENTYPE Type;
@@ -63,5 +63,8 @@ typedef enum {
 	GUCK_TOKEN_SEMICOLON,
 	GUCK_TOKEN_COLON,
 	GUCK_TOKEN_COMMA,
-	GUCK_TOKEN_POINT
+	GUCK_TOKEN_POINT,
+
+	GUCK_TOKEN_DQUOTE,
+	GUCK_TOKEN_SQUOTE
 } TokenType;

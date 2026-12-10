@@ -191,14 +191,13 @@ bool Guck_StringView_Compare(Guck_StringView this, Guck_StringView other)
 	return true;
 }
 
-Guck_StringView Guck_StringView_Convert(const char* c_string)
+Guck_StringView Guck_StringView_RefCString(const char* c_string)
 {
 	Guck_StringView str;
+	
 	size_t len = strlen(c_string);
 	str.Count = len;
-	str.Content = (char*)malloc(str.Count);
-	if (str.Content == NULL) return str;
-	memcpy(str.Content, c_string, str.Count);
+	str.Content = c_string;
 
 	return str;
 }

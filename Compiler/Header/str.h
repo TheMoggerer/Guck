@@ -49,7 +49,7 @@ typedef struct {
 	size_t Count;
 } Guck_StringView;
 
-Guck_StringView Guck_StringView_Convert(const char* c_string);
+Guck_StringView Guck_StringView_RefCString(const char* c_string);
 
 Guck_StringView Guck_StringView_RefString(Guck_String* string);
 
